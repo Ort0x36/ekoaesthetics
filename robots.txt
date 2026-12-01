@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://ekoaesthetics.vercel.app/sitemap.xml
