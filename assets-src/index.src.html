@@ -311,9 +311,10 @@ body.menu-on .mbar,body.menu-on .wa-flut,body.menu-on .toast{display:none!import
 .curso{position:relative;cursor:pointer;display:block}
 .curso input{position:absolute;opacity:0;pointer-events:none}
 .curso>span{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;padding:14px 16px;border:2px solid #D8C8C0;border-radius:20px;background:#fff;transition:border-color .2s,background .2s}
-.curso>span i{grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--nude);display:grid;place-items:center;font:600 18px/1 var(--f-tt);font-style:normal;color:var(--berry)}
+.curso>span i{grid-row:span 3;width:40px;height:40px;border-radius:50%;background:var(--nude);display:grid;place-items:center;font:600 18px/1 var(--f-tt);font-style:normal;color:var(--berry)}
 .curso>span b{font:600 20px/1.2 var(--f-tt)}
 .curso>span small{font-size:15px;color:var(--tx2)}
+.curso>span em{grid-column:2;font-style:normal;font-weight:700;font-size:16px;color:var(--berry)}
 .curso input:checked+span{border-color:var(--ink);background:#fff;box-shadow:inset 0 0 0 1px var(--ink)}
 .curso input:checked+span i{background:var(--ink);color:#fff}
 .curso input:focus-visible+span{outline:3px solid var(--berry);outline-offset:2px}
@@ -657,7 +658,7 @@ footer{background:var(--ink);color:#CFC6C3;padding:56px 0 calc(40px + env(safe-a
   <div class="rv">
    <span class="k">ÈKÓ Brow Academy</span>
    <h2>Learn the brows you see here.</h2>
-   <p class="lead">Enrolments opened on 31 October. Pick a course, a format and where you are starting from, and your enquiry goes to Abiola ready to answer with the next dates.</p>
+   <p class="lead">The February dates are out. Pick a course to see the days, the fee and the deposit. Book your place with the deposit on Linktree, or ask Abiola on WhatsApp first.</p>
    <div class="inc">
     <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg>Expert training</span>
     <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6M12 15.5c1-1 2.4-1.5 4-1.5 3.3 0 6 2.5 6 6"/></svg>Small class sizes</span>
@@ -665,10 +666,10 @@ footer{background:var(--ink);color:#CFC6C3;padding:56px 0 calc(40px + env(safe-a
     <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7M12 11v10"/></svg>Training kit included</span>
    </div>
    <div class="cursos" role="radiogroup" aria-label="Course">
-    <label class="curso"><input type="radio" name="curso" value="Brow Mastery" data-desc="Microblading, Ombré and Combo, beginner to advanced" checked><span><i>1</i><b>ÈKÓ Brow Mastery</b><small>Microblading, Ombré and Combo, beginner to advanced</small></span></label>
-    <label class="curso"><input type="radio" name="curso" value="Ombré Brow Course" data-desc="Ombré powder brows, beginner to advanced"><span><i>2</i><b>ÈKÓ Ombré Brow Course</b><small>Ombré powder brows, beginner to advanced</small></span></label>
-    <label class="curso"><input type="radio" name="curso" value="Brow Mapping Course" data-desc="Brow mapping, beginner to advanced"><span><i>3</i><b>ÈKÓ Brow Mapping Course</b><small>Mapping the shape that suits each face</small></span></label>
-    <label class="curso"><input type="radio" name="curso" value="Brow Lift Course" data-desc="Brow lamination and tinting, 1-day training"><span><i>4</i><b>ÈKÓ Brow Lift Course</b><small>Brow lamination and tinting, 1-day training</small></span></label>
+    <label class="curso"><input type="radio" name="curso" value="Brow Mastery: Microblading, Ombré &amp; Combo" data-info="4 days, 24 to 27 February, €2,500 (€650 deposit)" checked><span><i>1</i><b>Brow Mastery</b><small>Microblading, ombré and combo · 4 days · 24 to 27 Feb</small><em>€2,500 · €650 deposit</em></span></label>
+    <label class="curso"><input type="radio" name="curso" value="Ombré Brow Course" data-info="3 days, 18 to 20 February, €1,900 (€500 deposit)"><span><i>2</i><b>Ombré Brow Course</b><small>Ombré powder brows · 3 days · 18 to 20 Feb</small><em>€1,900 · €500 deposit</em></span></label>
+    <label class="curso"><input type="radio" name="curso" value="Brow Lift &amp; Tinting Course" data-info="1 day, 15 or 16 February, €450"><span><i>3</i><b>Brow Lift &amp; Tinting</b><small>Lamination and tinting · 1 day · 15 or 16 Feb</small><em>€450 · book with €100</em></span></label>
+    <label class="curso"><input type="radio" name="curso" value="Brow Mapping Course" data-info="15 or 16 February, €200 (€50 deposit)"><span><i>4</i><b>Brow Mapping Course</b><small>Beginner to advanced · 15 or 16 Feb</small><em>€200 · €50 deposit</em></span></label>
    </div>
    <fieldset class="ac-q"><legend>Format</legend><div class="chips">
     <label class="chip"><input type="radio" name="formato" value="group" checked><span>Small group</span></label>
@@ -683,10 +684,11 @@ footer{background:var(--ink);color:#CFC6C3;padding:56px 0 calc(40px + env(safe-a
     <p>Your message to the academy</p>
     <blockquote id="ac-msg"></blockquote>
     <div class="ctas">
-     <button class="bt bt-wa" type="button" id="ac-wa">{{WA}} Ask for dates on WhatsApp</button>
+     <button class="bt bt-wa" type="button" id="ac-wa">{{WA}} Ask about this course</button>
+     <a class="bt bt-k" href="https://linktr.ee/Ekoaesthetics" target="_blank" rel="noopener" data-ev="linktree_curso">Pay the deposit on Linktree</a>
      <a class="bt bt-o" href="https://www.instagram.com/ekobrow.academy" target="_blank" rel="noopener" data-ev="ig_academy">{{IG}} @ekobrow.academy</a>
     </div>
-    <p class="prev">Course dates and fees are confirmed by Abiola.</p>
+    <p class="prev">Fees, deposits and dates from the ÈKÓ Brow Courses on Linktree. Kit included in every course. Where there is a deposit, the balance is paid on the training day. Also on Linktree: the ÈKÓ Brow Design &amp; Mapping guide (PDF, €4.99).</p>
    </div>
   </div>
  </div>
@@ -987,7 +989,8 @@ var acMsg=document.getElementById("ac-msg");
 function acTexto(){
  var c=document.querySelector("input[name=curso]:checked"),fo=document.querySelector("input[name=formato]:checked").value,nv=document.querySelector("input[name=nivel]:checked").value;
  var niv={"new":"I'm new to brows","beauty":"I already work in beauty","pmu":"I already do PMU and want to level up"}[nv];
- return "Hi Abiola! I'm interested in the ÈKÓ "+c.value+" ("+c.getAttribute("data-desc")+").\nFormat: "+(fo==="group"?"small group":"1-to-1")+"\nAbout me: "+niv+".\n\nCould you send me the next dates, the fee and what's in the training kit? Thank you!";
+ var nome=c.value.replace(/&amp;/g,"&");
+ return "Hi Abiola! I'm interested in the ÈKÓ "+nome+" ("+c.getAttribute("data-info")+").\nFormat: "+(fo==="group"?"small group":"1-to-1")+"\nAbout me: "+niv+".\n\nIs there still a place? And what comes in the training kit? Thank you!";
 }
 function acAtualiza(){acMsg.textContent=acTexto()}
 document.getElementById("academy").addEventListener("change",acAtualiza);acAtualiza();
